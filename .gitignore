@@ -1,0 +1,41 @@
+# —— Python —— #
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# —— Environments —— #
+.venv/
+env/
+venv/
+ENV/
+
+# —— OS System Files —— #
+.DS_Store
+Thumbs.db
+
+# —— Flask specific —— #
+instance/
+*.log
+
+# —— IDE Files —— #
+.vscode/
+.idea/
+
+# —— Environment variables —— #
+.env
+*.env
+
+# —— SQL / DB files (optional, keeps your DB secret) —— #
+*.db
+*.sqlite
+*.sqlite3
+
+# —— Cache —— #
+*.cache
+.cache/
+
+# —— Compiled build —— #
+build/
+dist/
+*.egg-info/
